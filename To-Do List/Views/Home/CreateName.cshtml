@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Enter Your Name";
+}
+<h2>Enter Your Name To Create Your List</h2>
+
+<form asp-action="CreateName" method="post">
+    <div class="mb-3">
+        <label>Your Name:</label>
+        <input type="text" name="userName" class="form-control" />
+        <p>You name will store for only one day!</p>
+    </div>
+    <button href="/Home/CreateTask" type="submit" class="btn btn-primary">Create</button>
+</form>
+
+@if (ViewBag.Error != null)
+{
+    <p class="text-danger">@ViewBag.Error</p>
+}
